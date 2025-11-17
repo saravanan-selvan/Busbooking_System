@@ -1,0 +1,227 @@
+.dashboardContainer {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 32px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(60, 60, 120, 0.08), 0 1.5px 6px rgba(0,0,0,0.04);
+  }
+  
+  .heading {
+    font-size: 2rem;
+    margin-bottom: 24px;
+    font-weight: 700;
+    color: #1a2236;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+  
+  .busList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 28px;
+    padding: 0;
+    list-style: none;
+  }
+  
+  .busCard {
+    background: linear-gradient(135deg, #f9fafb 80%, #e3f0ff 100%);
+    border-radius: 18px;
+    box-shadow: 0 2px 14px rgba(30, 34, 54, 0.10);
+    padding: 28px 22px 22px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: box-shadow 0.2s, transform 0.2s;
+    border: 1px solid #e3e8ee;
+  }
+  
+  .busCard:hover {
+    box-shadow: 0 8px 32px rgba(30, 34, 54, 0.16);
+    transform: translateY(-4px) scale(1.02);
+  }
+  
+  .busTitle {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: #2255a4;
+    letter-spacing: 0.5px;
+  }
+  
+  .busInfo {
+    margin: 6px 0;
+    color: #444;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .busIcon {
+    font-size: 1.1em;
+    color: #2e70fa;
+  }
+  
+  .seatsBadge {
+    background: #e0f7fa;
+    color: #00796b;
+    font-weight: 600;
+    border-radius: 6px;
+    padding: 2px 10px;
+    font-size: 0.95rem;
+    margin-left: 8px;
+  }
+  
+  .bookButton {
+    margin-top: 18px;
+    padding: 12px 0;
+    width: 100%;
+    background: linear-gradient(90deg, #2e70fa 60%, #21d4fd 100%);
+    color: #fff;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.08rem;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    box-shadow: 0 1.5px 6px rgba(46,112,250,0.12);
+    letter-spacing: 1px;
+  }
+  
+  .bookButton:hover {
+    background: linear-gradient(90deg, #21d4fd 60%, #2e70fa 100%);
+    transform: translateY(-2px) scale(1.03);
+  }
+
+  /* Search Section */
+  .searchSection {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .searchBox {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 200px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    padding: 0.5rem 1rem;
+    box-shadow: 0 2px 12px rgba(46, 112, 250, 0.1);
+    border: 2px solid rgba(46, 112, 250, 0.2);
+    transition: all 0.3s;
+  }
+
+  .searchBox:focus-within {
+    border-color: rgba(46, 112, 250, 0.5);
+    box-shadow: 0 4px 20px rgba(46, 112, 250, 0.2);
+    transform: translateY(-2px);
+  }
+
+  .searchIcon {
+    color: #2e70fa;
+    font-size: 1.1rem;
+    margin-right: 0.8rem;
+    flex-shrink: 0;
+  }
+
+  .searchInput {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #1a2236;
+    background: transparent;
+    padding: 0.3rem 0;
+  }
+
+  .searchInput::placeholder {
+    color: #95a5a6;
+    font-weight: 400;
+  }
+
+  .clearButton {
+    padding: 0.75rem 1.5rem;
+    background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 2px 8px rgba(149, 165, 166, 0.2);
+  }
+
+  .clearButton:hover {
+    background: linear-gradient(135deg, #7f8c8d 0%, #95a5a6 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(149, 165, 166, 0.3);
+  }
+
+  .searchResults {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    padding: 0.8rem;
+    background: linear-gradient(135deg, #e3f0ff 0%, #d0e7ff 100%);
+    border-radius: 10px;
+    color: #2255a4;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: 1px solid rgba(46, 112, 250, 0.2);
+  }
+
+  .noBuses {
+    text-align: center;
+    padding: 3rem 2rem;
+    color: #7f8c8d;
+  }
+
+  .noBuses p {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  .clearSearchButton {
+    padding: 0.8rem 2rem;
+    background: linear-gradient(135deg, #2e70fa 0%, #21d4fd 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s;
+    margin-top: 1rem;
+  }
+
+  .clearSearchButton:hover {
+    background: linear-gradient(135deg, #21d4fd 0%, #2e70fa 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(46, 112, 250, 0.3);
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .searchSection {
+      flex-direction: column;
+    }
+    .searchBox {
+      width: 100%;
+      min-width: auto;
+    }
+    .clearButton {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+  
